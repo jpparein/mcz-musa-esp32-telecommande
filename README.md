@@ -1,5 +1,7 @@
 # Télécommande connectée pour poêle à pellets MCZ (ESP32 + CC1101)
 
+> **Une nouvelle version existe** : [mcz-musa-crowpanel](https://github.com/jpparein/mcz-musa-crowpanel), avec un écran tactile mural qui pilote le poêle directement par radio, même sans box ni internet.
+
 Piloter un poêle à pellets **MCZ Musa / Club Comfort Air 2.0** (télécommande « MAX LCD », 434,5 MHz) depuis un téléphone, un PC ou une tablette, avec un ESP32 et un module radio CC1101 — en gardant la télécommande d'origine, ou en la remplaçant.
 
 À notre connaissance, **le protocole radio de ces poêles n'était documenté nulle part**. Ce dépôt le décrit en détail (structure des trames, champs, contrôle, tables, comportements AUTO / ECO / NO AIR) et contient tout le code pour le reproduire.
