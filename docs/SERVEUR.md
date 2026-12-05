@@ -1,5 +1,7 @@
 # Le serveur : application web + file de commandes (Apache + PHP + SQLite)
 
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](SERVEUR.en.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](SERVEUR.md)
+
 Le serveur est **facultatif** pour piloter le poêle (l'ESP32 a sa page de secours, voir [MODE_SECOURS.md](MODE_SECOURS.md)), mais il apporte : l'application sur tous les appareils, les minuteurs, la programmation hebdomadaire, l'historique, le journal de l'ESP32.
 
 Choix de sécurité : **le serveur ne commande jamais le poêle directement.** Il ajoute des demandes dans une file ; c'est l'ESP32 qui vient les chercher (une fois par seconde), les envoie, puis rend compte. Une demande de plus de 2 minutes n'est pas exécutée.

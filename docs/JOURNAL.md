@@ -1,5 +1,7 @@
 # Journal du projet
 
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](JOURNAL.en.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](JOURNAL.md)
+
 Chronologie du projet, du 16 au 19 novembre 2026 pour l'essentiel (mise à jour au fil des étapes). Rien de secret ici.
 
 ## 1. Le but
