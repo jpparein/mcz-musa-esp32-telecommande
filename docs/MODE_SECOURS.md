@@ -1,5 +1,7 @@
 # Mode secours : l'ESP32 pilote le poêle seul
 
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](MODE_SECOURS.en.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](MODE_SECOURS.md)
+
 Si le serveur, la box ou le Wi-Fi de la maison tombent, l'ESP32 reste capable de piloter le poêle : il a sa propre page web et son propre Wi-Fi.
 
 ## Page de secours

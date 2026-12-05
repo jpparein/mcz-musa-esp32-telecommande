@@ -1,5 +1,7 @@
 # Tutoriel : comment on a retrouvé le protocole d'un poêle MCZ
 
+[![🇬🇧 English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-2456A6?style=for-the-badge)](TUTO.en.md) [![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-41644A?style=for-the-badge)](TUTO.md)
+
 Ce tutoriel raconte la méthode, pour que vous puissiez l'appliquer à ce poêle **ou à un autre** poêle/appareil à télécommande 433 MHz. Pour reproduire le projet tel quel, suivez [REPRODUIRE.md](REPRODUIRE.md). Pour les valeurs précises, voir [PROTOCOLE.md](PROTOCOLE.md).
 
 > Le décodage des trames a été réalisé avec l'aide de Claude Code (IA d'Anthropic) ; les captures et les essais réels sont de l'auteur.
